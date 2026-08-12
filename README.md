@@ -1,1 +1,1 @@
-COSMIC ARUNI<MA is a repositpory which contains 
+COSMIC ARUNIMA is a repositpory which contains 
